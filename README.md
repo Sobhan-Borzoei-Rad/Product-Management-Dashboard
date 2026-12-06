@@ -1,16 +1,89 @@
-# React + Vite
+# Product Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Product Management Dashboard that allows users to manage products through CRUD operations.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display a list of products
+- Add new products
+- Edit existing products
+- Delete products
+- Manage product information:
+  - Name
+  - Price
+  - Category
+  - Stock availability
+- Controlled forms and input validation
+- State management with React Hooks
+- Reusable React components
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript (ES6+)
+- Vite
+- HTML5
+- CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   ├── Header/
+│   ├── ProductList/
+│   ├── ProductCard/
+│   └── ProductForm/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Product-Management-Dashboard.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd Product-Management-Dashboard
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📌 Learning Objectives
+
+This project was built to practice React fundamentals, including:
+
+- Components and Props
+- useState Hook
+- Rendering Lists with map()
+- Conditional Rendering
+- Controlled Components
+- Lifting State Up
+- Array Methods (map, filter)
+- CRUD Operations
+
+## 👨‍💻 Author
+
+**Sobhan Borzoei Rad**
+
+GitHub: [Sobhan Borzoei Rad](https://github.com/Sobhan-Borzoei-Rad)
+
+---
+
+⭐ If you find this project useful, feel free to star the repository.
