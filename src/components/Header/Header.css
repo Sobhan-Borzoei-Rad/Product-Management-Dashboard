@@ -1,0 +1,17 @@
+.main-header {
+    background: #1e293b;
+    color: white;
+    padding: 28px 4%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.main-header p {
+    margin: 8px 0 0;
+    color: #cbd5e1;
+    font-size: 14px;
+}
